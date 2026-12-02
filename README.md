@@ -5,9 +5,12 @@
 You make a calendar with 24 doors, send one link to your friends, and each of them leaves a short note behind an empty door. From December 1 to December 24 you open one door a day. There is no app to install and no account to create.
 
 <p>
-  <img src="screenshots/home.png" alt="Home page with the create form: a name field and three themes" width="250">
-  <img src="screenshots/guest.png" alt="A friend's view of a calendar with filled and empty doors" width="250">
-  <img src="screenshots/owner.png" alt="The owner opening door 1 and reading the note behind it" width="250">
+  <img src="screenshots/home.png" alt="Home page: a winter-night header with the create form and three themes" width="760">
+</p>
+<p>
+  <img src="screenshots/calendar-cocoa.png" alt="A friend's view of a calendar in the Cocoa Cabin theme, with lit doors where notes are waiting" width="250">
+  <img src="screenshots/owner-pine.png" alt="The owner's view in the Midnight Pine theme, reading the note behind door 1" width="250">
+  <img src="screenshots/share-image.png" alt="The tall share image with the door grid and the calendar code, in the Frosted Berry theme" width="250">
 </p>
 
 ## How it works
@@ -21,6 +24,7 @@ You make a calendar with 24 doors, send one link to your friends, and each of th
 
 - **A private owner link.** There is no login, so most calendars like this are tied to one browser. Here you also get a private link that reopens your calendar as its owner on a new phone or after clearing your browser.
 - **Notes stay sealed on the server.** The text of a note is not sent to the owner's browser before its day. Friends never see each other's notes. The person who wrote a note can reread or delete it.
+- **Four languages.** English, German, Spanish and French, each with its own pages.
 - **Late starts work.** If you make a calendar in the middle of December, doors whose date has already passed open as soon as a friend fills them.
 - **You control your calendar.** The owner can delete any note or the whole calendar at any time.
 - **No links in notes.** Notes are plain short text, so a calendar cannot be used to pass around spam links.
