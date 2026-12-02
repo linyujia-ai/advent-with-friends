@@ -33,7 +33,7 @@ You make a calendar with 24 doors, send one link to your friends, and each of th
 
 ## Built with
 
-Next.js on Cloudflare Workers, with a D1 (SQLite) database. Pages are rendered on the server, so the site works on slow phones and inside in-app browsers.
+Next.js on Cloudflare Workers, with a D1 (SQLite) database. Pages are rendered on the server, so the first screen arrives as plain HTML.
 
 This repository holds the project description and screenshots. The application source is not published here.
 
