@@ -22,9 +22,10 @@ You make a calendar with 24 doors, send one link to your friends, and each of th
 
 ## What makes it different
 
+- **Personalized story cards & 6-second musical videos.** Design a winter card in six styles, ask your friends a question, let them add decorations, and export a 6-second video with music for Instagram or Snapchat Stories.
 - **A private owner link.** There is no login, so most calendars like this are tied to one browser. Here you also get a private link that reopens your calendar as its owner on a new phone or after clearing your browser.
-- **Notes stay sealed on the server.** The text of a note is not sent to the owner's browser before its day. Friends never see each other's notes. The person who wrote a note can reread or delete it.
-- **Four languages.** English, German, Spanish and French, each with its own pages.
+- **Notes stay sealed on the server.** The text of a note is not sent to the owner's browser before its day. Friends never see each other's notes. The person who wrote a note can reread or delete it, and owners can react to notes once opened.
+- **Four languages.** [English](https://tryadventwithfriends.com/), [Français](https://tryadventwithfriends.com/fr), [Deutsch](https://tryadventwithfriends.com/de), and [Español](https://tryadventwithfriends.com/es), each with its own pages.
 - **Late starts work.** If you make a calendar in the middle of December, doors whose date has already passed open as soon as a friend fills them.
 - **You control your calendar.** The owner can delete any note or the whole calendar at any time.
 - **No links in notes.** Notes are plain short text, so a calendar cannot be used to pass around spam links.
@@ -34,6 +35,10 @@ You make a calendar with 24 doors, send one link to your friends, and each of th
 - [Advent calendar note ideas: 100 short messages for friends](https://tryadventwithfriends.com/advent-calendar-note-ideas)
 - [Online Advent calendar for friends: free, no app, no sign-up](https://tryadventwithfriends.com/online-advent-calendar-for-friends)
 - [How Advent With Friends works: links, calendar codes and opening doors](https://tryadventwithfriends.com/how-it-works)
+- [Last-minute Advent calendar: start any day in December](https://tryadventwithfriends.com/last-minute-advent-calendar)
+- [Advent calendar for your best friend: 24 ideas](https://tryadventwithfriends.com/advent-calendar-for-best-friend)
+- [Long-distance Advent calendar: free online ideas](https://tryadventwithfriends.com/long-distance-advent-calendar)
+- [Group Advent calendar for friends, teams & classes](https://tryadventwithfriends.com/group-advent-calendar)
 
 ## Built with
 
